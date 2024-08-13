@@ -1,6 +1,5 @@
 ##  Requisitos Funcionais
 
-* Bloquear acesso do usuário após n tentativas de acesso sem sucesso
 * Alterar Senha de usuário pelo próprio ou pela área de suporte.
 * Permitir modificação no cadastro
 * Permitir o envio de ordens de compra (OC)
@@ -41,6 +40,7 @@
 
 ## Requisitos Não Funcionais
 
+* Bloquear acesso do usuário após n tentativas de acesso sem sucesso
 * Cadastro do usuário
 * Login no sistema
 * Liberação de cadastro após conferência da documentação.
