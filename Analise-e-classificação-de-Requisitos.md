@@ -29,52 +29,26 @@
 * Permitir Venda de ação fracionada/lote automaticamente
 * Visualizar "Extrato" das ações com todos os negócios realizados com ela em um determinado período
 * Cotação das ações em carteira
+* Permitir personalização da visualização de cotações
+* Incluir botão de "negócio rápido" para ações em carteira
+* Exibir maiores altas e maiores baixas
+* Incluir botão de "negócio rápido" para ações com maior alta ou maior baixa
+* Desenvolver "sugestões" de compra e venda personalizada
+* Configurar Alertas de cotação por e-mail ou SMS
+* Simular opção de negócios (compra/venda)
+* Apresentar gráfico intraday e histórico da ação
+* Apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo
+* Enviar alerta por SMS ou e-mail quando acesso for bloqueado por excesso de tentativas
+* Exibir Data/hora do último login
 
 ## Requisitos Não Funcionais
 
+* Liberação de cadastro após conferência da documentação.
+* Permitir usuário recuperar senha por e-mail após identificação.
+* Criar "guia do iniciante" para novos usuários
+
 ## Regras de Negócio
 
- [RF]
-Liberação de cadastro após conferência da documentação [RNF]
-Permitir usuário recuperar senha por e-mail após identificação. [RNF]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
-Permitir consulta de status da OC [RN]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
-Permitir consulta de status da OV [RN]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
- [RF]
-Emitir aviso caso cliente esteja negociando no mercado fracionário [RN]
- [RF]
- [RF]
-Permitir personalização da visualização de cotações [RF]
-Incluir botão de "negócio rápido" para ações em carteira [RF]
-Exibir maiores altas e maiores baixas [RF]
-Incluir botão de "negócio rápido" para ações com maior alta ou maior baixa [RF]
-Desenvolver "sugestões" de compra e venda personalizada [RF]
-Configurar Alertas de cotação por e-mail ou SMS [RF]
-Criar "guia do iniciante" para novos usuários [RNF]
-Simular opção de negócios (compra/venda) [RF]
-Apresentar gráfico intraday e histórico da ação [RF]
-Apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo [RF]
-Enviar alerta por SMS ou e-mail quando acesso for bloqueado por excesso de tentativas [RF]
-Exibir Data/hora do último login [RF]
+* Permitir consulta de status da OC
+* Permitir consulta de status da OV
+* Emitir aviso caso cliente esteja negociando no mercado fracionário
