@@ -1,5 +1,7 @@
 ##  Requisitos Funcionais
 
+* Permitir consulta de status da OC
+* Permitir consulta de status da OV
 * Permitir modificação no cadastro
 * Permitir o envio de ordens de compra (OC)
 * Cancelamento da ordem de Compra
@@ -34,7 +36,7 @@
 * Simular opção de negócios (compra/venda)
 * Apresentar gráfico intraday e histórico da ação
 * Apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo
-* Enviar alerta por SMS ou e-mail quando acesso for bloqueado por excesso de tentativas
+
 * Exibir Data/hora do último login
 
 ## Requisitos Não Funcionais
@@ -45,10 +47,8 @@
 * Login no sistema
 * Liberação de cadastro após conferência da documentação.
 * Permitir usuário recuperar senha por e-mail após identificação.
+* Enviar alerta por SMS ou e-mail quando acesso for bloqueado por excesso de tentativas
 * Criar "guia do iniciante" para novos usuários
 
 ## Regras de Negócio
-
-* Permitir consulta de status da OC
-* Permitir consulta de status da OV
 * Emitir aviso caso cliente esteja negociando no mercado fracionário
