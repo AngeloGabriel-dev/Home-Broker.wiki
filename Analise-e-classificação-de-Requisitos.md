@@ -31,7 +31,8 @@
 * Incluir botão de "negócio rápido" para ações em carteira
 * Exibir maiores altas e maiores baixas
 * Incluir botão de "negócio rápido" para ações com maior alta ou maior baixa
-* Desenvolver "sugestões" de compra e venda personalizada
+
+
 * Configurar Alertas de cotação por e-mail ou SMS
 * Simular opção de negócios (compra/venda)
 * Apresentar gráfico intraday e histórico da ação
@@ -49,6 +50,8 @@
 * Permitir usuário recuperar senha por e-mail após identificação.
 * Enviar alerta por SMS ou e-mail quando acesso for bloqueado por excesso de tentativas
 * Criar "guia do iniciante" para novos usuários
+* Desenvolver "sugestões" de compra e venda personalizada
+
 
 ## Regras de Negócio
 * Emitir aviso caso cliente esteja negociando no mercado fracionário
