@@ -1,7 +1,5 @@
 ##  Requisitos Funcionais
 
-* Cadastro do usuário
-* Login no sistema
 * Bloquear acesso do usuário após n tentativas de acesso sem sucesso
 * Alterar Senha de usuário pelo próprio ou pela área de suporte.
 * Permitir modificação no cadastro
@@ -43,6 +41,8 @@
 
 ## Requisitos Não Funcionais
 
+* Cadastro do usuário
+* Login no sistema
 * Liberação de cadastro após conferência da documentação.
 * Permitir usuário recuperar senha por e-mail após identificação.
 * Criar "guia do iniciante" para novos usuários
