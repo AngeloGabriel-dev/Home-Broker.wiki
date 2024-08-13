@@ -1,6 +1,5 @@
 ##  Requisitos Funcionais
 
-* Alterar Senha de usuário pelo próprio ou pela área de suporte.
 * Permitir modificação no cadastro
 * Permitir o envio de ordens de compra (OC)
 * Cancelamento da ordem de Compra
@@ -40,6 +39,7 @@
 
 ## Requisitos Não Funcionais
 
+* Alterar Senha de usuário pelo próprio ou pela área de suporte.
 * Bloquear acesso do usuário após n tentativas de acesso sem sucesso
 * Cadastro do usuário
 * Login no sistema
